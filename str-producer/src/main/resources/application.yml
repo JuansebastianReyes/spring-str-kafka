@@ -1,0 +1,6 @@
+server:
+  port: 8000
+spring:
+  Kafka:
+    producer:
+      bootstrap-servers: localhost:9092
